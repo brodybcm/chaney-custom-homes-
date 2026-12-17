@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="theme-color" content="#f9f9f4">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="description" content="Explore a website concept for Chaney Custom Homes in Lake Park, Georgia, designed by Small Seed Software.">
+  <title>Chaney Custom Homes | Website concept by Small Seed Software</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/cormorant-garamond.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/dm-sans.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body id="home">
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+ <symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></symbol>
+ <symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+ <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+ <symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+ <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <div class="head shell">
+  <a class="brand" href="#home" aria-label="Chaney Custom Homes, home">
+   <img src="assets/mark.svg" width="76" height="52" alt="">
+   <span>Chaney<small>Custom Homes</small></span>
+  </a>
+  <button type="button" class="menu" aria-label="Open menu" aria-controls="links" aria-expanded="false"><span></span><span></span></button>
+  <nav id="links" aria-label="Primary">
+   <div class="nav-links">
+    <a href="#story">Our Story</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#services">Services</a>
+    <a href="#faq">FAQs</a>
+    <a href="#contact">Contact</a>
+   </div>
+   <button type="button" class="btn dark" data-plan>Plan Your Project</button>
+  </nav>
+ </div>
+</header>
+<main id="main">
+ <section class="hero" aria-label="Photos from Chaney Custom Homes" aria-roledescription="carousel">
+   <div class="photos" aria-hidden="true">
+    <img src="assets/chaney-front.webp" width="1160" height="870" alt="" class="current" fetchpriority="high">
+    <img src="assets/chaney-living.webp" width="1160" height="870" alt="" fetchpriority="low">
+    <img src="assets/chaney-entry.webp" width="1160" height="870" alt="" fetchpriority="low">
+   </div>
+   <div class="shell hero-inner">
+    <div class="intro">
+     <p class="kicker"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Lake Park, Georgia</p>
+     <h1>Custom homes <br class="phone-break">in <br class="wide-break">South Georgia.</h1>
+     <p class="lead">Bobby and Laine Chaney have been building homes here for over 20 years.</p>
+     <a class="btn light" href="#gallery"><svg class="icon" aria-hidden="true"><use href="#grid"/></svg>Explore the Gallery</a>
+    </div>
+    <div class="slider-bar">
+     <div class="slides">
+      <button aria-label="Show front porch" aria-pressed="true" type="button"></button>
+      <button aria-label="Show living room" aria-pressed="false" type="button"></button>
+      <button aria-label="Show front entry" aria-pressed="false" type="button"></button>
+      <span aria-live="polite" aria-atomic="true" id="caption">Front porch</span>
+     </div>
+     <div class="arrows">
+      <button type="button" class="round" aria-label="Previous photo" data-dir="-1"><svg class="icon" aria-hidden="true"><use href="#prev"/></svg></button>
+      <button type="button" class="round" aria-label="Next photo" data-dir="1"><svg class="icon" aria-hidden="true"><use href="#next"/></svg></button>
+     </div>
+    </div>
+   </div>
+ </section>
+ <section id="story" class="shell section story">
+   <div class="prose">
+    <p class="kicker">Our story</p>
+    <h2>Meet the Chaneys</h2>
+    <p>In Lake Park, the first conversation about a new home might start with a sketch, a piece of land, or a favorite spot under an oak tree.</p>
+    <p>Bobby and Laine Chaney build custom homes across South Georgia. With in-house drafting, they can help turn those early ideas into a plan, right down to where the afternoon light falls on the porch.</p>
+    <a class="textlink" href="#services">How we can help</a>
+   </div>
+   <img class="site-photo" src="assets/chaney-sign.webp" width="1160" height="870" loading="lazy" alt="Chaney Custom Homes sign in front of a home under construction">
+ </section>
+ <section id="gallery" class="section gallery" aria-labelledby="gallery-title">
+  <div class="shell">
+   <div class="gallery-head">
+    <div><p class="kicker">Photo gallery</p><h2 id="gallery-title">A closer look</h2></div>
+    <p>Open a photo to see the details. Choose “Use this idea” to include a favorite feature in your project brief.</p>
+   </div>
+   <div class="studies">
+    <button type="button" class="study" data-index="0">
+     <span class="crop"><img loading="lazy" src="assets/chaney-front.webp" width="1160" height="870" alt="White home with a long covered porch, a dormer and a dark roof against tall pines"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+     <span class="name">Front porch</span>
+    </button>
+    <button type="button" class="study" data-index="1">
+     <span class="crop"><img loading="lazy" src="assets/chaney-living.webp" width="1160" height="870" alt="Coffered ceiling above a fireplace, built-in shelves and tall windows framing double doors"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+     <span class="name">Living room</span>
+    </button>
+    <button type="button" class="study" data-index="2">
+     <span class="crop"><img loading="lazy" src="assets/chaney-entry.webp" width="1160" height="870" alt="Pair of wood doors with glass panes under a covered entry with white columns"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+     <span class="name">Front entry</span>
+    </button>
+    <button type="button" class="study" data-index="3">
+     <span class="crop"><img loading="lazy" src="assets/chaney-shutters.webp" width="1160" height="870" alt="Wood shutters on black rails beside the windows of a white gabled home"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+     <span class="name">Wood shutters</span>
+    </button>
+    <button type="button" class="study" data-index="4">
+     <span class="crop"><img loading="lazy" src="assets/chaney-kitchen.webp" width="1160" height="1547" alt="White kitchen with pendant lights over a narrow island, dark flooring and a sink under a window"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+     <span class="name">Kitchen island</span>
+    </button>
+    <button type="button" class="study" data-index="5">
+     <span class="crop"><img loading="lazy" src="assets/chaney-bath.webp" width="1160" height="870" alt="Two sinks in a long white vanity beside a glass shower with dark trim"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+     <span class="name">Double vanity</span>
+    </button>
+   </div>
+  </div>
+ </section>
+ <section class="section shell split" id="services">
+   <div><p class="kicker">Our services</p><h2>From plans <br>to porches</h2></div>
+   <div class="service-list">
+    <article><h3>Custom homes</h3><p>Start with how you live, from the kitchen where everyone gathers to a quiet bedroom on the other side of the house.</p><button type="button" class="textlink" data-plan="Custom home">Plan a new home</button></article>
+    <article><h3>Renovations</h3><p>Tell us which parts of the house you love and which rooms no longer work for you. A few photos and a rough sketch are a useful place to start.</p><button type="button" class="textlink" data-plan="Renovation">Plan a renovation</button></article>
+    <article><h3>Land &amp; drafting</h3><p>Chaney also offers land development and in-house blueprint drawings. Bring a survey or a floor plan if you have one.</p><button type="button" class="textlink" data-plan="Land or drafting">Discuss a lot or plan</button></article>
+   </div>
+ </section>
+ <section class="section faq" id="faq">
+  <div class="shell split">
+   <div><p class="kicker">FAQs</p><h2>Before you call</h2></div>
+   <div>
+    <details open><summary>What should I bring to a first conversation?</summary><p>A town or lot location, a rough timeline and a short list of priorities are a good start. If you already have drawings, include them in the conversation. Use the <button class="textlink" type="button" data-plan>project planner</button> to put your ideas in one place.</p></details>
+    <details><summary>Where does Chaney build?</summary><p>Chaney Custom Homes is based in Lake Park and builds in South Georgia. Share the town or county with Bobby or Laine to confirm whether your site is in range.</p></details>
+    <details><summary>Can I get help with a floor plan?</summary><p>Yes. Chaney offers in-house blueprint drawings. Start with the rooms you need, how they should connect and any constraints on your lot.</p></details>
+    <details><summary>How can I get a free quote?</summary><p>Call <a class="textlink" href="#contact">Bobby or Laine</a> to talk through your project and request a free quote. A project brief can help you explain what you have in mind.</p></details>
+   </div>
+  </div>
+ </section>
+</main>
+<footer id="contact">
+ <div class="shell">
+  <div class="foot-main">
+   <div><p class="kicker">Contact</p><h2>Let’s talk about your home.</h2><button type="button" class="btn light" data-plan>Plan Your Project</button></div>
+   <div class="contact">
+    <h3>Chaney Custom Homes</h3><p>Lake Park, Georgia<br>Monday to Friday, 8 am to 5 pm</p>
+    <dl><dt>Bobby</dt><dd>229-560-8857</dd><dt>Laine</dt><dd>229-560-8858</dd></dl>
+   </div>
+  </div>
+  <div class="foot-meta"><span>Independent website concept by Small Seed Software. Photos from <a href="https://chaneycustomhomes.com/gallery" target="_blank" rel="noopener noreferrer">Chaney Custom Homes</a>. No live inquiries.</span><a href="#home">Back to top</a></div>
+ </div>
+</footer>
+<dialog id="viewer" aria-labelledby="detail-title">
+ <button class="round close" aria-label="Close gallery" type="button" data-close><svg class="icon" aria-hidden="true"><use href="#x"/></svg></button>
+ <div class="frame">
+   <img id="detail-img" alt="">
+   <button type="button" class="round" aria-label="Previous image" data-shift="-1"><svg class="icon" aria-hidden="true"><use href="#prev"/></svg></button>
+   <button type="button" class="round" aria-label="Next image" data-shift="1"><svg class="icon" aria-hidden="true"><use href="#next"/></svg></button>
+ </div>
+ <div class="detail-body">
+  <div aria-live="polite" aria-atomic="true">
+   <p class="kicker">Chaney Custom Homes</p><h2 id="detail-title"></h2><p id="detail-copy"></p>
+  </div>
+  <button type="button" class="btn dark" id="use">Use this idea</button>
+ </div>
+</dialog>
+<dialog id="planner" aria-labelledby="planner-title">
+ <div class="planner-head"><p class="kicker">Project planner</p><button type="button" class="round" data-close aria-label="Close planner"><svg class="icon" aria-hidden="true"><use href="#x"/></svg></button></div>
+ <div class="planner-body">
+  <h2 id="planner-title" tabindex="-1">What’s on your mind?</h2>
+  <p class="notice">Demo only. Your brief stays in this tab. Nothing is sent to the builder.</p>
+  <form id="brief" autocomplete="off" onsubmit="return false">
+   <div class="idea" hidden><img alt="" width="72" height="54"><div><small>Inspiration</small><span></span></div><button type="button" class="textlink" id="remove">Remove</button></div>
+   <fieldset><legend>Project type</legend><div class="choices">
+    <label><input type="radio" name="project" value="Custom home" checked><span>Custom home</span></label>
+    <label><input type="radio" name="project" value="Renovation"><span>Renovation</span></label>
+    <label><input type="radio" name="project" value="Land or drafting"><span>Land or drafting</span></label>
+   </div></fieldset>
+   <div class="fields">
+    <label>Town or county<input name="place" placeholder="e.g. Lake Park" maxlength="90" required pattern=".*\S.*" title="Enter a town or county."></label>
+    <label>When might you start?<select name="timing"><option>Still exploring</option><option>Within 6 months</option><option>6 to 12 months</option><option>In a year or more</option></select></label>
+   </div>
+   <label>What matters most? <span class="optional">(optional)</span><textarea name="notes" rows="3" maxlength="700" placeholder="A porch that catches the evening breeze…"></textarea></label>
+   <button class="btn dark" type="submit">Preview My Brief</button>
+  </form>
+  <div id="result" hidden>
+   <div id="output" tabindex="0"></div>
+   <div class="result-actions"><button type="button" class="btn dark" id="copy">Copy Brief</button><button type="button" id="edit" class="textlink">Edit brief</button><button type="button" id="reset" class="textlink">Start over</button></div>
+   <p role="status" id="status"></p>
+  </div>
+ </div>
+</dialog>
+</body>
+</html>
