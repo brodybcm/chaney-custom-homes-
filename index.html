@@ -11,8 +11,8 @@
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="preload" href="assets/cormorant-garamond.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/dm-sans.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <script src="main.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=family1">
+  <script src="main.js?v=family1" defer></script>
 </head>
 <body id="home">
 <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
@@ -71,15 +71,35 @@
     </div>
    </div>
  </section>
- <section id="story" class="shell section story">
+ <section id="story" class="shell section story" aria-labelledby="story-title">
+   <div class="family" role="group" aria-label="Chaney family photos" aria-roledescription="carousel">
+    <div class="album" id="family-album" aria-live="polite" aria-atomic="true">
+     <img src="assets/chaney-family.webp" width="1000" height="1779" loading="lazy" alt="The Chaney family together on the beach, dressed in yellow and white">
+     <img src="assets/chaney-couple.webp" width="1000" height="1660" loading="lazy" alt="A couple embracing by the water" aria-hidden="true">
+     <img src="assets/chaney-together.webp" width="1100" height="826" loading="lazy" alt="A family selfie on a sunny porch" aria-hidden="true">
+     <img src="assets/chaney-mugs.webp" width="1000" height="750" loading="lazy" alt="Two mugs marked Nana and Papa in front of a framed family portrait" aria-hidden="true">
+    </div>
+    <div class="album-controls">
+     <div class="album-picks">
+      <button type="button" aria-label="Show family beach portrait" aria-controls="family-album" aria-pressed="true"><img src="assets/chaney-family.webp" loading="lazy" alt=""></button>
+      <button type="button" aria-label="Show couple at the beach" aria-controls="family-album" aria-pressed="false"><img src="assets/chaney-couple.webp" loading="lazy" alt=""></button>
+      <button type="button" aria-label="Show family on the porch" aria-controls="family-album" aria-pressed="false"><img src="assets/chaney-together.webp" loading="lazy" alt=""></button>
+      <button type="button" aria-label="Show Nana and Papa mugs" aria-controls="family-album" aria-pressed="false"><img src="assets/chaney-mugs.webp" loading="lazy" alt=""></button>
+     </div>
+     <div class="album-arrows">
+      <button class="round" type="button" aria-label="Previous family photo" aria-controls="family-album" data-step="-1"><svg class="icon" aria-hidden="true"><use href="#prev"/></svg></button>
+      <button class="round" type="button" aria-label="Next family photo" aria-controls="family-album" data-step="1"><svg class="icon" aria-hidden="true"><use href="#next"/></svg></button>
+     </div>
+    </div>
+   </div>
    <div class="prose">
     <p class="kicker">Our story</p>
-    <h2>Meet the Chaneys</h2>
-    <p>In Lake Park, the first conversation about a new home might start with a sketch, a piece of land, or a favorite spot under an oak tree.</p>
-    <p>Bobby and Laine Chaney build custom homes across South Georgia. With in-house drafting, they can help turn those early ideas into a plan, right down to where the afternoon light falls on the porch.</p>
+    <h2 id="story-title">Meet the Chaneys</h2>
+    <p>When the whole family comes over, how many chairs do you pull up to the table? That’s the kind of detail Bobby and Laine Chaney can work into your floor plan.</p>
+    <p>Beneath a beach portrait in their family album, the Chaneys share the rule they build by.</p>
+    <blockquote>“Always build it as if it were for one of them.”</blockquote>
     <a class="textlink" href="#services">How we can help</a>
    </div>
-   <img class="site-photo" src="assets/chaney-sign.webp" width="1160" height="870" loading="lazy" alt="Chaney Custom Homes sign in front of a home under construction">
  </section>
  <section id="gallery" class="section gallery" aria-labelledby="gallery-title">
   <div class="shell">
@@ -116,7 +136,10 @@
   </div>
  </section>
  <section class="section shell split" id="services">
-   <div><p class="kicker">Our services</p><h2>From plans <br>to porches</h2></div>
+   <div>
+    <p class="kicker">Our services</p><h2>From plans <br>to porches</h2>
+    <img class="site-photo" src="assets/chaney-sign.webp" width="1160" height="870" loading="lazy" alt="Chaney Custom Homes sign at a construction site in South Georgia">
+   </div>
    <div class="service-list">
     <article><h3>Custom homes</h3><p>Start with how you live, from the kitchen where everyone gathers to a quiet bedroom on the other side of the house.</p><button type="button" class="textlink" data-plan="Custom home">Plan a new home</button></article>
     <article><h3>Renovations</h3><p>Tell us which parts of the house you love and which rooms no longer work for you. A few photos and a rough sketch are a useful place to start.</p><button type="button" class="textlink" data-plan="Renovation">Plan a renovation</button></article>

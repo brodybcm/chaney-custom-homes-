@@ -62,6 +62,22 @@ function sliderKeys(region, change) {
   }, {passive:true});
 }
 sliderKeys(one('.hero'),delta => changeSlide(selected + delta));
+const familyPhotos = all('.album img');
+const familyPicks = all('.album-picks button');
+let familyIndex = 0;
+function showFamilyPhoto(index) {
+  familyIndex = wrap(index, familyPhotos.length);
+  familyPhotos.forEach((photo, i) => {
+    const active = i === familyIndex;
+    photo.setAttribute('aria-hidden', String(!active));
+    familyPicks[i].setAttribute('aria-pressed', String(active));
+  });
+}
+familyPicks.forEach((pick, i) => pick.onclick = () => showFamilyPhoto(i));
+all('.album-arrows button').forEach(button => {
+  button.onclick = () => showFamilyPhoto(familyIndex + Number(button.dataset.step));
+});
+sliderKeys(one('.family'), step => showFamilyPhoto(familyIndex + step));
 const viewer = one('#viewer');
 const planner = one('#planner');
 let detail = 0;

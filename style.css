@@ -1,4 +1,5 @@
 @font-face{font-family:ChaneySerif;src:url(assets/cormorant-garamond.woff) format("woff");font-display:swap}
+@font-face{font-family:ChaneySerif;src:url(assets/cormorant-garamond-italic.woff) format("woff");font-style:italic;font-weight:500;font-display:swap}
 @font-face{font-family:Sans;src:url(assets/dm-sans.woff) format("woff");font-display:swap}
 :root{--paper:#faf9f4;--green:#1b392f;--ink:#182e27;--faint:#eef0e8;--line:#cdd3c8;--muted:#47584f;--serif:ChaneySerif,Georgia,serif;--side:clamp(1.5rem,6.15vw,8rem);--head:clamp(5.3rem,6.8vw,6.7rem)}
 *{box-sizing:border-box}
@@ -73,12 +74,29 @@ nav a{white-space:nowrap;font-size:1rem;padding:.75rem 0}
 .round .icon{width:1.4rem;height:1.4rem}
 .round:hover{color:var(--ink);background:var(--paper)}
 .section{padding-block:clamp(4.4rem,7.5vw,9rem)}
-.story{display:grid;grid-template-columns:47% 51%;justify-content:space-between;align-items:center;padding-block:clamp(4.2rem,6.5vw,7.9rem)}
+.story{display:grid;grid-template-columns:48% 44%;justify-content:space-between;align-items:center;padding-block:clamp(4.2rem,6.5vw,7.9rem)}
+.family{min-width:0;touch-action:pan-y pinch-zoom}
+.album{position:relative;aspect-ratio:4/3;background:#e6e5dc;overflow:hidden}
+.album img{position:absolute;inset:0;width:100%;height:100%;transition:opacity .35s ease}
+.album img[aria-hidden=true]{opacity:0;pointer-events:none}
+.album img:first-child,.album-picks button:first-child img{object-position:50% 22%}
+.album img:nth-child(2),.album-picks button:nth-child(2) img{object-position:50% 25%}
+.album-controls,.album-arrows,.album-picks{display:flex;align-items:center}
+.album-controls{justify-content:space-between;gap:.75rem;margin-top:1rem}
+.album-picks{gap:clamp(.35rem,.7vw,.75rem);min-width:0}
+.album-picks button{width:clamp(2.8rem,5.2vw,5.6rem);min-width:0;min-height:44px;padding:4px 0;position:relative}
+.album-picks img{width:100%;aspect-ratio:4/3;opacity:.68;transition:opacity .2s}
+.album-picks button[aria-pressed=true] img,.album-picks button:hover img{opacity:1}
+.album-picks button[aria-pressed=true]::after{content:"";position:absolute;inset:auto 0 -2px;height:2px;background:var(--green)}
+.album-arrows{flex:none;gap:.55rem}
+.album-arrows .round{border-color:#839389;background:transparent;color:var(--green);width:2.8rem;height:2.8rem}
+.album-arrows .round:hover{background:var(--green);border-color:var(--green);color:var(--paper)}
 .prose{max-width:34rem}
-.prose h2{margin-bottom:1.5rem}
+.prose h2{margin-bottom:1.5rem;text-wrap:balance;font-size:clamp(3rem,4.4vw,5rem)}
+.prose blockquote{color:var(--green);font:italic 500 clamp(2rem,2.8vw,3.2rem)/1.1 var(--serif);letter-spacing:-.028em;text-wrap:balance;margin:1.55rem 0 1.1rem}
 .prose p:not(.kicker),.service-list p,.gallery-head>p,details p,#detail-copy,.notice{color:var(--muted);margin:.9rem 0;line-height:1.72;font-size:clamp(1rem,1.22vw,1.26rem)}
 .prose a{display:inline-block;margin-top:.75rem}
-.site-photo{height:auto;width:100%}
+.site-photo{height:auto;width:100%;max-width:24rem;margin-top:2.25rem}
 .gallery{background:#e8ede5}
 .gallery-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:clamp(2rem,3.3vw,4rem)}
 .gallery-head>p{width:45%;max-width:36rem;margin:0 0 .22rem;font-size:1rem}
@@ -162,7 +180,7 @@ textarea{resize:vertical}
  .lead{max-width:23rem}
  .hero h1{font-size:7.5vw}
  .hero-inner{min-height:clamp(35rem,65vw,43rem)}
- .story{grid-template-columns:51% 47%}
+ .story{grid-template-columns:47% 47%}
 }
 @media(max-width:60em){
  :root{--head:4.85rem}
@@ -185,6 +203,15 @@ textarea{resize:vertical}
  .foot-main{padding-block:4rem}.foot-main h2{max-width:8em}
  .contact{min-width:13rem}.contact h3{font-size:1.8rem}
  .detail-body{gap:1rem;padding:1.5rem}
+}
+@media(max-width:50em){
+ .story{display:block;max-width:36rem}
+ .family{margin-bottom:2.3rem}
+ .album-controls{margin-top:.65rem}
+ .album-picks{flex:1}
+ .album-picks button{width:clamp(3rem,14vw,4.4rem)}
+ .album-arrows{gap:.4rem}
+ .album-arrows .round{height:44px;width:44px}
 }
 @media(max-width:700px){
  :root{--side:6.2vw;--head:4.4rem}
@@ -215,7 +242,8 @@ textarea{resize:vertical}
  h2,.story h2,.split h2{font-size:clamp(2.6rem,10.7vw,3.35rem)}
  .split h2 br{display:none}.split h2 br:after{content:' '}
  .prose h2{margin-bottom:1.18rem}
- .site-photo{margin:2rem auto 0}
+ .site-photo{margin:1.7rem 0 0;max-width:none}
+ .prose blockquote{font-size:clamp(1.85rem,7.8vw,2.4rem);line-height:1.12;margin:1.35rem 0 .85rem}
  .gallery-head>p{width:100%;margin-top:1.1rem}
  .studies{grid-template-columns:1fr;gap:2rem}
  .name{margin-top:.85rem}
